@@ -1,0 +1,36 @@
+{
+  "backupServers": [
+    {
+      "apiKey": "AIzaSyBwNC9G6cd9Ql_-94pNpg0BR6XrJJ26p64",
+      "projectId": "orbix-backup-ef0ca"
+    },
+    {
+      "apiKey": "AIzaSyDU0BJNRigEEvZ4n6AmOevrN8eiDyQFkqo",
+      "projectId": "orbix-backup-2"
+    },
+    {
+      "apiKey": "AIzaSyA5cK82eGRfBXlhUuAFrcrjMbHraMb_k4E",
+      "projectId": "orbix-backup-3"
+    },
+    {
+      "apiKey": "AIzaSyCXk4dOCfczzhdbNd2Vhnzbpd3oFmaRqf0",
+      "projectId": "orbix-backup-4"
+    },
+    {
+      "apiKey": "AIzaSyDK7Q17L6mou9fiOr2GVxR0nqm23m_Bb1g",
+      "projectId": "orbix-backup-5"
+    },
+    {
+      "apiKey": "AIzaSyDCNOZ5YC3_jerPhYvgLz-rYKlviHgojIk",
+      "projectId": "orbix-backup-6"
+    },
+    {
+      "apiKey": "AIzaSyADJf_MQjjv_t87EqakrjUP7erVp7qQCww",
+      "projectId": "orbix-backup-7"
+    },
+    {
+      "apiKey": "AIzaSyAv0WYrSOfAgotOUwG-CTEwIRqA1ZtvgiM",
+      "projectId": "orbix-backup-8"
+    }
+  ]
+}
